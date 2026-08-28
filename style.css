@@ -1,0 +1,118 @@
+:root {
+    --bs-primary: #047857; /* Rich Tropical Emerald Green */
+    --bs-primary-rgb: 4, 120, 87;
+    --bs-secondary: #0ea5e9; /* Ocean Blue Accent */
+    --bs-light-bg: #f0fdf4; /* Soft Tropical Light Green Background */
+    --bs-dark-slate: #064e3b; /* Deep Island Jungle Dark */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bs-light-bg);
+    color: #1c2d27;
+}
+
+.navbar {
+    border-bottom: 3px solid var(--bs-secondary);
+    background-color: var(--bs-dark-slate) !important;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(6, 78, 59, 0.88), rgba(4, 120, 87, 0.82)), url('ph.png.png') no-repeat center center;
+    background-size: cover;
+    color: white;
+    padding: 130px 0;
+}
+
+/* Introduction Banner Styling */
+.intro-banner {
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* National Symbols Section Styling */
+.symbols-section {
+    background-color: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.symbol-card {
+    border: none;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(4, 120, 87, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.symbol-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(4, 120, 87, 0.12);
+}
+
+/* Force Equal Height Cards and Flex Layout */
+.gallery-card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    cursor: pointer;
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 6px 20px rgba(4, 120, 87, 0.08);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(4, 120, 87, 0.22);
+}
+
+.gallery-img-wrapper {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.gallery-card:hover .gallery-img {
+    transform: scale(1.06);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-text {
+    margin-top: auto;
+}
+
+/* Category Cards */
+.category-card {
+    border: none;
+    border-left: 5px solid var(--bs-primary) !important;
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(4, 120, 87, 0.06);
+}
+
+.category-card:hover {
+    background-color: #f0fdf4;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(4, 120, 87, 0.14);
+}
+
+.footer-custom {
+    background-color: var(--bs-dark-slate);
+    border-top: 3px solid var(--bs-secondary);
+}
